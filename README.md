@@ -1,6 +1,3 @@
-# fraud-sql
-SQL analysis of payment fraud and rule prototyping
-
 # Анализ транзакционного фрода и проектирование правил выявления (SQL)
 
 Учебный аналитический кейс на открытом датасете транзакций с Kaggle `(https://www.kaggle.com/datasets/ealaxi/paysim1)`. Задача — исследовать распределение мошеннических операций (`isFraud`), оценить текущее правило (`isFlaggedFraud`) и сформулировать простые правила с расчётом метрик **precision** и **recall**.
